@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="BrickMaster Studio & Store - Dijital Montaj Kılavuzu Arşivi">
+    <meta name="author" content="KOÜ Bilişim Sistemleri Mühendisliği">
+
+    <title>BrickMaster - Kılavuz Arşivi</title>
+
+    <!-- FontAwesome & Google Fonts -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:200,300,400,600,700,800,900" rel="stylesheet">
+
+    <!-- SB Admin 2 Orijinal CSS -->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+
+    <style>
+        #accordionSidebar { background-color: #2f323e !important; background-image: none !important; }
+        #accordionSidebar .sidebar-heading.h-blue { color: #4e88ff !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+        #accordionSidebar .sidebar-heading.h-green { color: #2ecc71 !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+        #accordionSidebar .sidebar-heading.h-yellow { color: #f1b935 !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+        #accordionSidebar .sidebar-heading.h-red { color: #e74a3b !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+
+        #accordionSidebar .i-blue { color: #4e88ff !important; }
+        #accordionSidebar .i-green { color: #2ecc71 !important; }
+        #accordionSidebar .i-yellow { color: #f1b935 !important; }
+        #accordionSidebar .i-red { color: #e74a3b !important; }
+
+        #accordionSidebar .nav-item .nav-link { color: #d1d5db !important; font-size: 0.92rem; padding: 0.75rem 1rem; }
+        #accordionSidebar .nav-item .nav-link:hover { color: #ffffff !important; background-color: rgba(255, 255, 255, 0.05) !important; }
+
+        #accordionSidebar .nav-item .nav-link[data-toggle="collapse"]:not(.collapsed),
+        #accordionSidebar .nav-item .nav-link[data-toggle="collapse"]:hover {
+            color: #f1b935 !important;
+            background-color: rgba(241, 185, 53, 0.12) !important;
+        }
+        #accordionSidebar .nav-item .nav-link[data-toggle="collapse"]::after { color: #f1b935 !important; }
+
+        #accordionSidebar .collapse-inner { background-color: #242631 !important; border: 1px solid #3c4052 !important; }
+        #accordionSidebar .collapse-item { color: #d1d5db !important; font-size: 0.85rem !important; }
+        #accordionSidebar .collapse-item:hover,
+        #accordionSidebar .collapse-item.active {
+            color: #f1b935 !important;
+            background-color: rgba(241, 185, 53, 0.15) !important;
+            font-weight: bold !important;
+        }
+
+        .brand-text-yellow { color: #f1b935 !important; font-weight: 900 !important; letter-spacing: 1.5px; font-size: 1.15rem; }
+        .brand-icon-yellow { color: #f1b935 !important; }
+        .border-left-brick-yellow { border-left: .25rem solid #f1b935 !important; }
+    </style>
+</head>
+
+<body id="page-top">
+
+    <div id="wrapper">
+
+        <!-- SIDEBAR -->
+        <ul class="navbar-nav sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <a class="sidebar-brand d-flex align-items-center justify-content-center my-2" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15 mr-2">
+                    <i class="fas fa-cubes fa-2x brand-icon-yellow"></i>
+                </div>
+                <div class="sidebar-brand-text brand-text-yellow">BRICKMASTER</div>
+            </a>
+
+            <hr class="sidebar-divider my-1 border-secondary">
+
+            <!-- 1. VİTRİN & GİRİŞ -->
+            <div class="sidebar-heading h-blue mt-3">VİTRİN & GİRİŞ</div>
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-home i-blue"></i>
+                    <span>Ana Sayfa</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider my-2 border-secondary">
+
+            <!-- 2. KURUMSAL -->
+            <div class="sidebar-heading h-green">KURUMSAL</div>
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">
+                    <i class="fas fa-fw fa-info-circle i-green"></i>
+                    <span>Hakkımızda</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="mission.html">
+                    <i class="fas fa-fw fa-bullseye i-green"></i>
+                    <span>Misyon & Vizyon</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="contact.html">
+                    <i class="fas fa-fw fa-envelope i-green"></i>
+                    <span>İletişim & Harita</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider my-2 border-secondary">
+
+            <!-- 3. KOLEKSİYON & BİRİMLER -->
+            <div class="sidebar-heading h-yellow">KOLEKSİYON & BİRİMLER</div>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseProducts">
+                    <i class="fas fa-fw fa-boxes i-yellow"></i>
+                    <span>Ürünlerimiz</span>
+                </a>
+                <div id="collapseProducts" class="collapse" data-parent="#accordionSidebar">
+                    <div class="py-2 collapse-inner rounded">
+                        <h6 class="collapse-header text-warning font-weight-bold">Set Çeşitleri:</h6>
+                        <a class="collapse-item" href="product-details.html">Ferrari Daytona SP3</a>
+                        <a class="collapse-item" href="product-castle.html">MOC Orta Çağ Kalesi</a>
+                        <a class="collapse-item" href="product-falcon.html">UCS Millennium Falcon</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#" data-toggle="collapse" data-target="#collapseUnits" aria-expanded="true">
+                    <i class="fas fa-fw fa-sitemap i-yellow"></i>
+                    <span>Birimlerimiz</span>
+                </a>
+                <div id="collapseUnits" class="collapse show" data-parent="#accordionSidebar">
+                    <div class="py-2 collapse-inner rounded">
+                        <h6 class="collapse-header text-warning font-weight-bold">Birim Masaları:</h6>
+                        <a class="collapse-item active" href="guides.html">Kılavuz Arşivi</a>
+                        <a class="collapse-item" href="logistics.html">Lojistik & Ayıklama</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="missing-part.html">
+                    <i class="fas fa-fw fa-puzzle-piece i-yellow"></i>
+                    <span>Eksik Parça Masası</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider my-2 border-secondary">
+
+            <!-- 4. VERİLER & YÖNETİM -->
+            <div class="sidebar-heading h-red">VERİLER & YÖNETİM</div>
+            <li class="nav-item">
+                <a class="nav-link" href="charts.html">
+                    <i class="fas fa-fw fa-chart-pie i-red"></i>
+                    <span>Rakamlarla BrickMaster</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="announcements.html">
+                    <i class="fas fa-fw fa-bullhorn i-red"></i>
+                    <span>Duyuru Arşivi</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="admin.html">
+                    <i class="fas fa-fw fa-user-shield i-red"></i>
+                    <span>Yönetim Paneli</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider d-none d-md-block my-3 border-secondary">
+
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+        </ul>
+        <!-- SIDEBAR BİTİŞ -->
+
+        <!-- İÇERİK ALANI -->
+        <div id="content-wrapper" class="d-flex flex-column bg-light">
+
+            <div id="content">
+
+                <!-- TOPBAR -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow-sm">
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3 text-warning">
+                        <i class="fa fa-bars"></i>
+                    </button>
+
+                    <h5 class="m-0 font-weight-bold text-gray-800 d-none d-sm-inline-block">
+                        <i class="fas fa-book-open text-warning mr-2"></i>BrickMaster Dijital Montaj Kılavuzları Birimi
+                    </h5>
+
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <span class="text-gray-600 small font-weight-bold">
+                                KOÜ Bilişim Sistemleri Müh. | TBL303
+                            </span>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- SAYFA İÇERİĞİ -->
+                <div class="container-fluid">
+
+                    <!-- Başlık -->
+                    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+                        <div>
+                            <h1 class="h3 mb-0 text-gray-800 font-weight-bold">Dijital Kılavuz Arşivi (PDF Kütüphanesi)</h1>
+                            <p class="text-muted small mb-0">Resmi LEGO setleri ve stüdyomuzun özel MOC tasarımları için yüksek çözünürlüklü montaj kitapçıkları.</p>
+                        </div>
+                        <a href="index.html" class="btn btn-sm btn-warning text-dark shadow-sm font-weight-bold">
+                            <i class="fas fa-arrow-left fa-sm mr-1"></i> Vitrine Geri Dön
+                        </a>
+                    </div>
+
+                    <!-- Arama Kutusu -->
+                    <div class="card shadow-sm border-left-brick-yellow mb-4">
+                        <div class="card-body py-3">
+                            <div class="form-row align-items-center">
+                                <div class="col-md-9 mb-2 mb-md-0">
+                                    <input type="text" id="guideSearchInput" class="form-control form-control-sm" placeholder="Set kodu veya model adına göre kılavuz ara (Örn: Ferrari, 42115, Falcon, Kale)...">
+                                </div>
+                                <div class="col-md-3">
+                                    <span class="small text-muted"><i class="fas fa-file-pdf text-danger mr-1"></i>Toplam <strong>1.450+</strong> Vektörel PDF</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kılavuz Kartları -->
+                    <div class="row" id="guideList">
+
+                        <div class="col-md-6 col-lg-4 mb-4 guide-card">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <span class="badge badge-primary">Technic 1:8</span>
+                                        <span class="text-muted small font-weight-bold">#TK-42115</span>
+                                    </div>
+                                    <h5 class="font-weight-bold text-gray-800">Ferrari Daytona SP3 Montaj Kitapçığı</h5>
+                                    <p class="small text-muted">2 Cilt (Kitapçık 1 & 2) - 8 ileri sıralı şanzıman ve V12 motor diyagramları dahil.</p>
+                                    <ul class="list-unstyled small text-gray-700 mb-3">
+                                        <li><i class="fas fa-layer-group text-warning mr-1"></i> Sayfa Sayısı: <strong>624 Sayfa</strong></li>
+                                        <li><i class="fas fa-hdd text-warning mr-1"></i> Dosya Boyutu: <strong>45.2 MB (PDF)</strong></li>
+                                    </ul>
+                                    <a href="#" class="btn btn-sm btn-outline-danger btn-block font-weight-bold" onclick="alert('Ferrari_Daytona_SP3_Kilavuz.pdf indiriliyor...'); return false;">
+                                        <i class="fas fa-download mr-1"></i> Kılavuzu İndir (PDF)
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4 mb-4 guide-card">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <span class="badge badge-warning text-dark">MOC Özel</span>
+                                        <span class="text-muted small font-weight-bold">#MOC-8821</span>
+                                    </div>
+                                    <h5 class="font-weight-bold text-gray-800">Orta Çağ Gözetleme Kalesi Kılavuzu</h5>
+                                    <p class="small text-muted">BrickMaster Studio mühendisleri tarafından BrickLink Studio 2.0 ile hazırlanan adım adım plan.</p>
+                                    <ul class="list-unstyled small text-gray-700 mb-3">
+                                        <li><i class="fas fa-layer-group text-warning mr-1"></i> Sayfa Sayısı: <strong>810 Sayfa</strong></li>
+                                        <li><i class="fas fa-hdd text-warning mr-1"></i> Dosya Boyutu: <strong>58.0 MB (PDF)</strong></li>
+                                    </ul>
+                                    <a href="#" class="btn btn-sm btn-outline-danger btn-block font-weight-bold" onclick="alert('MOC_OrtaCag_Kalesi_Kilavuz.pdf indiriliyor...'); return false;">
+                                        <i class="fas fa-download mr-1"></i> Kılavuzu İndir (PDF)
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4 mb-4 guide-card">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <span class="badge badge-danger">Star Wars UCS</span>
+                                        <span class="text-muted small font-weight-bold">#SW-75192</span>
+                                    </div>
+                                    <h5 class="font-weight-bold text-gray-800">UCS Millennium Falcon Dev Kılavuz</h5>
+                                    <p class="small text-muted">7.541 parçalık koleksiyon setinin 17 torba aşamalı spiral ciltli dijital baskısı.</p>
+                                    <ul class="list-unstyled small text-gray-700 mb-3">
+                                        <li><i class="fas fa-layer-group text-warning mr-1"></i> Sayfa Sayısı: <strong>1.379 Sayfa</strong></li>
+                                        <li><i class="fas fa-hdd text-warning mr-1"></i> Dosya Boyutu: <strong>120.4 MB (PDF)</strong></li>
+                                    </ul>
+                                    <a href="#" class="btn btn-sm btn-outline-danger btn-block font-weight-bold" onclick="alert('UCS_Millennium_Falcon_Kilavuz.pdf indiriliyor...'); return false;">
+                                        <i class="fas fa-download mr-1"></i> Kılavuzu İndir (PDF)
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- KURUMSAL FOOTER -->
+            <footer class="bg-white border-top shadow-sm mt-4 pt-4 pb-3">
+                <div class="container-fluid px-4">
+                    <div class="row small text-gray-700">
+                        <div class="col-md-4 mb-3">
+                            <h6 class="font-weight-bold text-dark"><i class="fas fa-cubes text-warning mr-1"></i> BrickMaster Studio & Store</h6>
+                            <p class="text-muted mb-1">Orijinal LEGO koleksiyon setleri, özel MOC tasarımları ve dijital montaj kılavuzları portalı.</p>
+                            <span class="text-muted">Web: www.brickmaster.kou.edu.tr</span>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <h6 class="font-weight-bold text-dark">İletişim & Adres</h6>
+                            <p class="text-muted mb-1"><i class="fas fa-map-marker-alt text-success mr-1"></i> KOÜ Umuttepe Yerleşkesi, Bilişim Ar-Ge Binası No: 4, İzmit / Kocaeli</p>
+                            <p class="text-muted mb-0"><i class="fas fa-phone text-primary mr-1"></i> +90 (262) 303 10 00 · <i class="fas fa-envelope text-danger ml-1 mr-1"></i> destek@brickmaster.kou.edu.tr</p>
+                        </div>
+                        <div class="col-md-4 mb-3 text-md-right">
+                            <h6 class="font-weight-bold text-dark">Sosyal Medya & Tasarım</h6>
+                            <div class="mb-2">
+                                <a href="#" class="text-gray-600 mr-3"><i class="fab fa-instagram fa-lg"></i></a>
+                                <a href="#" class="text-gray-600 mr-3"><i class="fab fa-youtube fa-lg"></i></a>
+                                <a href="https://github.com/elifgngrn/brickmaster-project" target="_blank" class="text-gray-600"><i class="fab fa-github fa-lg"></i></a>
+                            </div>
+                            <p class="text-muted mb-0">Tasarım & Geliştirme: <strong>Elif Güngören</strong> | KOÜ BSM TBL303 © 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="js/sb-admin-2.min.js"></script>
+    <script>
+        $('#guideSearchInput').on('keyup', function() {
+            var value = $(this).val().toLowerCase();
+            $('#guideList .guide-card').filter(function() {
+                $(this).toggle($(this).text().toLowerCase().indexOf(value) > -1);
+            });
+        });
+    </script>
+</body>
+</html>
