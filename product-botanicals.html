@@ -198,7 +198,7 @@
             <li class="nav-item">
                 <a class="nav-link" href="admin.html">
                     <i class="fas fa-fw fa-user-shield i-red"></i>
-                    <span>Yönetim Paneli</span>
+                    <span><i class="fas fa-lock small mr-1" aria-hidden="true"></i>Yönetim Paneli</span>
                 </a>
             </li>
 
@@ -225,7 +225,7 @@
                         <i class="fas fa-boxes text-warning mr-2"></i>BrickMaster Koleksiyon & Model Kataloğu
                     </h5>
 
-                    <ul class="navbar-nav ml-auto">
+                    <ul class="navbar-nav ml-auto"><li class="nav-item"><div class="bm-store-controls px-2"><button class="bm-store-btn" type="button" data-open-cart aria-label="Sepeti aç">🛒 Sepet <span class="bm-cart-count" data-cart-count>0</span></button><button class="bm-store-btn" type="button" data-open-auth>Giriş Yap / Kayıt Ol</button><button class="bm-store-btn d-none" type="button" data-logout>Çıkış Yap</button></div></li>
                         <li class="nav-item">
                             <span class="text-gray-600 small font-weight-bold">
                                 KOÜ Bilişim Sistemleri Müh. | TBL303
@@ -307,11 +307,11 @@
                                         </li>
                                     </ul>
 
-                                    <a href="#" class="btn btn-success btn-block font-weight-bold shadow-sm py-2 mb-2" onclick="alert('Satın alma simülasyonu: LEGO Botanicals Çiçek Duvarı (11503) sepete eklendi.'); return false;">
+                                    <a href="#" class="btn btn-success btn-block font-weight-bold shadow-sm py-2 mb-2" onclick="return addToCart('11503');">
                                         <i class="fas fa-shopping-cart mr-2"></i>Hemen Sipariş Ver
                                     </a>
 
-                                    <a href="#" class="btn btn-outline-danger btn-block font-weight-bold btn-sm py-2" onclick="alert('Botanicals_11503_Cicek_Duvari_Kilavuzu.pdf indiriliyor...'); return false;">
+                                    <a href="docs/Botanicals_11503_Cicek_Duvari_Kilavuzu.pdf" download class="btn btn-outline-danger btn-block font-weight-bold btn-sm py-2" >
                                         <i class="fas fa-file-pdf mr-2"></i>Resmi Montaj Kılavuzunu İndir (PDF - 28 MB)
                                     </a>
                                 </div>
@@ -383,31 +383,7 @@
             </div>
 
             <!-- KURUMSAL FOOTER -->
-            <footer class="bg-white border-top shadow-sm mt-4 pt-4 pb-3">
-                <div class="container-fluid px-4">
-                    <div class="row small text-gray-700">
-                        <div class="col-md-4 mb-3">
-                            <h6 class="font-weight-bold text-dark"><i class="fas fa-cubes text-warning mr-1"></i> BrickMaster Studio & Store</h6>
-                            <p class="text-muted mb-1">Orijinal LEGO koleksiyon setleri, özel MOC tasarımları ve dijital montaj kılavuzları portalı.</p>
-                            <span class="text-muted">Web: www.brickmaster.kou.edu.tr</span>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <h6 class="font-weight-bold text-dark">İletişim & Adres</h6>
-                            <p class="text-muted mb-1"><i class="fas fa-map-marker-alt text-success mr-1"></i> KOÜ Umuttepe Yerleşkesi, Bilişim Ar-Ge Binası No: 4, İzmit / Kocaeli</p>
-                            <p class="text-muted mb-0"><i class="fas fa-phone text-primary mr-1"></i> +90 (262) 303 10 00 · <i class="fas fa-envelope text-danger ml-1 mr-1"></i> destek@brickmaster.kou.edu.tr</p>
-                        </div>
-                        <div class="col-md-4 mb-3 text-md-right">
-                            <h6 class="font-weight-bold text-dark">Sosyal Medya & Tasarım</h6>
-                            <div class="mb-2">
-                                <a href="#" class="text-gray-600 mr-3"><i class="fab fa-instagram fa-lg"></i></a>
-                                <a href="#" class="text-gray-600 mr-3"><i class="fab fa-youtube fa-lg"></i></a>
-                                <a href="https://github.com/elifgngrn/brickmaster-project" target="_blank" class="text-gray-600"><i class="fab fa-github fa-lg"></i></a>
-                            </div>
-                            <p class="text-muted mb-0">Tasarım & Geliştirme: <strong>Elif Güngören</strong> | KOÜ BSM TBL303 © 2026</p>
-                        </div>
-                    </div>
-                </div>
-            </footer>
+            <footer class="bg-white border-top shadow-sm mt-4 pt-4 pb-3"><div class="container-fluid px-4"><div class="row small text-gray-700"><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">BrickMaster Studio &amp; Store</h6><p class="text-muted mb-1">Orijinal LEGO koleksiyon setleri, özel MOC tasarımları ve dijital montaj kılavuzları portalı.</p></div><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">Adres &amp; İletişim</h6><p class="text-muted mb-1">KOÜ Umuttepe Yerleşkesi, Bilişim Sistemleri Mühendisliği, İzmit / Kocaeli</p><a href="contact.html">İletişim sayfası</a></div><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">Bağlantılar &amp; Künye</h6><p class="mb-1"><a href="https://github.com/elifgngrn/brickmaster-project" target="_blank" rel="noopener">GitHub deposu</a></p><span class="text-muted">Tasarım &amp; Geliştirme: Elif Güngören | KOÜ BSM TBL303 &copy; 2026</span></div></div></div></footer>
 
         </div>
     </div>
@@ -429,5 +405,6 @@
         }
     </script>
 
+    <script src="js/brickmaster-store.js"></script>
 </body>
 </html>

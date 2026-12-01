@@ -89,7 +89,7 @@
         .border-left-brick-green { border-left: .25rem solid #2ecc71 !important; }
         .border-left-brick-yellow { border-left: .25rem solid #f1b935 !important; }
     </style>
-</head>
+<script>document.documentElement.style.visibility="hidden";try{const u=JSON.parse(localStorage.getItem("brickmaster_user")||"null");if(!u||u.role!=="admin"){location.replace("login.html?redirect=admin.html")}else{document.documentElement.style.visibility="visible"}}catch(e){location.replace("login.html?redirect=admin.html")}</script></head>
 
 <body id="page-top">
 
@@ -199,7 +199,7 @@
             <li class="nav-item active-red">
                 <a class="nav-link" href="admin.html">
                     <i class="fas fa-fw fa-user-shield i-red"></i>
-                    <span>Yönetim Paneli</span>
+                    <span><i class="fas fa-lock small mr-1" aria-hidden="true"></i>Yönetim Paneli</span>
                 </a>
             </li>
 
@@ -226,7 +226,7 @@
                         <i class="fas fa-cogs text-brick-red mr-2"></i>BrickMaster Stüdyo & Mağaza Yönetim Konsolu
                     </h5>
 
-                    <ul class="navbar-nav ml-auto">
+                    <ul class="navbar-nav ml-auto"><li class="nav-item"><div class="bm-store-controls px-2"><button class="bm-store-btn" type="button" data-open-cart aria-label="Sepeti aç">🛒 Sepet <span class="bm-cart-count" data-cart-count>0</span></button><button class="bm-store-btn" type="button" data-open-auth>Giriş Yap / Kayıt Ol</button><button class="bm-store-btn d-none" type="button" data-logout>Çıkış Yap</button></div></li>
                         <li class="nav-item">
                             <span class="badge badge-danger p-2 font-weight-bold">
                                 <i class="fas fa-user-lock mr-1"></i> Yönetici Modu (Simülasyon)
@@ -323,7 +323,7 @@
                                 <div class="card-body">
 
                                     <div id="setSuccessAlert" class="alert alert-success d-none alert-dismissible fade show" role="alert">
-                                        <i class="fas fa-check-circle mr-2"></i><strong>Set Başarıyla Eklendi!</strong> Model katalog veritabanına ve vitrine dahil edildi.
+                                        <i class="fas fa-check-circle mr-2"></i><strong>Set Başarıyla Eklendi!</strong> Kayıt tarayıcı demosuna kaydedildi (localStorage); sunucuya gönderilmedi.
                                         <button type="button" class="close" data-dismiss="alert"><span>&times;</span></button>
                                     </div>
 
@@ -368,11 +368,11 @@
                                         <div class="form-row">
                                             <div class="form-group col-md-6">
                                                 <label for="setImage" class="small font-weight-bold text-gray-700">Ürün Vitrin Görseli</label>
-                                                <input type="file" class="form-control-file small" id="setImage" accept="image/*">
+                                                <input type="file" class="form-control-file small" id="setImage" accept="image/*"><small class="form-text text-muted">Sunucu taraflı veritabanı/dosya sistemi yoktur. Seçilen dosyaların yalnızca adı ve demo kayıtları bu tarayıcının localStorage alanında tutulur; dosyanın kendisi yüklenmez.</small>
                                             </div>
                                             <div class="form-group col-md-6">
                                                 <label for="setPdf" class="small font-weight-bold text-gray-700">Dijital Kılavuz (PDF)</label>
-                                                <input type="file" class="form-control-file small" id="setPdf" accept=".pdf">
+                                                <input type="file" class="form-control-file small" id="setPdf" accept=".pdf"><small class="form-text text-muted">Sunucu taraflı veritabanı/dosya sistemi yoktur. Seçilen dosyaların yalnızca adı ve demo kayıtları bu tarayıcının localStorage alanında tutulur; dosyanın kendisi yüklenmez.</small>
                                             </div>
                                         </div>
 
@@ -396,7 +396,7 @@
                                 <div class="card-body">
 
                                     <div id="announcementSuccessAlert" class="alert alert-success d-none alert-dismissible fade show" role="alert">
-                                        <i class="fas fa-check-circle mr-2"></i><strong>Duyuru Yayınlandı!</strong> Yeni duyuru arşive eklendi ve ana sayfa modalına bağlandı.
+                                        <i class="fas fa-check-circle mr-2"></i><strong>Duyuru Yayınlandı!</strong> Duyuru tarayıcı demosuna kaydedildi (localStorage); sunucuya gönderilmedi.
                                         <button type="button" class="close" data-dismiss="alert"><span>&times;</span></button>
                                     </div>
 
@@ -432,7 +432,7 @@
                                             <label for="annFile" class="small font-weight-bold text-brick-red d-block mb-1">
                                                 <i class="fas fa-paperclip mr-1"></i>İndirilebilir Dosya Eki (PDF / Word / Görsel)
                                             </label>
-                                            <input type="file" class="form-control-file small" id="annFile" accept=".pdf,.doc,.docx,image/*">
+                                            <input type="file" class="form-control-file small" id="annFile" accept=".pdf,.doc,.docx,image/*"><small class="form-text text-muted">Sunucu taraflı veritabanı/dosya sistemi yoktur. Seçilen dosyaların yalnızca adı ve demo kayıtları bu tarayıcının localStorage alanında tutulur; dosyanın kendisi yüklenmez.</small>
                                             <small class="text-muted font-italic">Ders isterine uygun olarak; kullanıcılar bu dosyayı modal penceresinden indirebilecektir.</small>
                                         </div>
 
@@ -477,8 +477,8 @@
                                             <td>14.999 ₺</td>
                                             <td><span class="badge badge-success">Stokta</span></td>
                                             <td>
-                                                <button class="btn btn-sm btn-outline-info py-0 px-2" onclick="alert('Düzenleme simülasyonu: Set bilgileri yüklendi.');"><i class="fas fa-edit"></i></button>
-                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" onclick="alert('Silme simülasyonu: Bu kayıt silinemez.');"><i class="fas fa-trash"></i></button>
+                                                <button class="btn btn-sm btn-outline-info py-0 px-2" ><i class="fas fa-edit"></i></button>
+                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" ><i class="fas fa-trash"></i></button>
                                             </td>
                                         </tr>
                                         <tr>
@@ -489,8 +489,8 @@
                                             <td>9.450 ₺</td>
                                             <td><span class="badge badge-success">Stokta</span></td>
                                             <td>
-                                                <button class="btn btn-sm btn-outline-info py-0 px-2" onclick="alert('Düzenleme simülasyonu: Set bilgileri yüklendi.');"><i class="fas fa-edit"></i></button>
-                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" onclick="alert('Silme simülasyonu: Bu kayıt silinemez.');"><i class="fas fa-trash"></i></button>
+                                                <button class="btn btn-sm btn-outline-info py-0 px-2" ><i class="fas fa-edit"></i></button>
+                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" ><i class="fas fa-trash"></i></button>
                                             </td>
                                         </tr>
                                         <tr>
@@ -501,8 +501,8 @@
                                             <td>32.000 ₺</td>
                                             <td><span class="badge badge-warning text-dark">Kritik Stok</span></td>
                                             <td>
-                                                <button class="btn btn-sm btn-outline-info py-0 px-2" onclick="alert('Düzenleme simülasyonu: Set bilgileri yüklendi.');"><i class="fas fa-edit"></i></button>
-                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" onclick="alert('Silme simülasyonu: Bu kayıt silinemez.');"><i class="fas fa-trash"></i></button>
+                                                <button class="btn btn-sm btn-outline-info py-0 px-2" ><i class="fas fa-edit"></i></button>
+                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" ><i class="fas fa-trash"></i></button>
                                             </td>
                                         </tr>
                                         <tr>
@@ -513,8 +513,8 @@
                                             <td>4.850 ₺</td>
                                             <td><span class="badge badge-success">Stokta</span></td>
                                             <td>
-                                                <button class="btn btn-sm btn-outline-info py-0 px-2" onclick="alert('Düzenleme simülasyonu: Set bilgileri yüklendi.');"><i class="fas fa-edit"></i></button>
-                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" onclick="alert('Silme simülasyonu: Bu kayıt silinemez.');"><i class="fas fa-trash"></i></button>
+                                                <button class="btn btn-sm btn-outline-info py-0 px-2" ><i class="fas fa-edit"></i></button>
+                                                <button class="btn btn-sm btn-outline-danger py-0 px-2" ><i class="fas fa-trash"></i></button>
                                             </td>
                                         </tr>
                                     </tbody>
@@ -527,31 +527,7 @@
             </div>
 
             <!-- Footer -->
-<footer class="bg-white border-top shadow-sm mt-4 pt-4 pb-3">
-                <div class="container-fluid px-4">
-                    <div class="row small text-gray-700">
-                        <div class="col-md-4 mb-3">
-                            <h6 class="font-weight-bold text-dark"><i class="fas fa-cubes text-warning mr-1"></i> BrickMaster Studio & Store</h6>
-                            <p class="text-muted mb-1">Orijinal LEGO koleksiyon setleri, özel MOC tasarımları ve dijital montaj kılavuzları portalı.</p>
-                            <span class="text-muted">Web: www.brickmaster.kou.edu.tr</span>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <h6 class="font-weight-bold text-dark">İletişim & Adres</h6>
-                            <p class="text-muted mb-1"><i class="fas fa-map-marker-alt text-success mr-1"></i> KOÜ Umuttepe Yerleşkesi, Bilişim Ar-Ge Binası No: 4, İzmit / Kocaeli</p>
-                            <p class="text-muted mb-0"><i class="fas fa-phone text-primary mr-1"></i> +90 (262) 303 10 00 · <i class="fas fa-envelope text-danger ml-1 mr-1"></i> destek@brickmaster.kou.edu.tr</p>
-                        </div>
-                        <div class="col-md-4 mb-3 text-md-right">
-                            <h6 class="font-weight-bold text-dark">Sosyal Medya & Tasarım</h6>
-                            <div class="mb-2">
-                                <a href="#" class="text-gray-600 mr-3"><i class="fab fa-instagram fa-lg"></i></a>
-                                <a href="#" class="text-gray-600 mr-3"><i class="fab fa-youtube fa-lg"></i></a>
-                                <a href="https://github.com/elifgngrn/brickmaster-project" target="_blank" class="text-gray-600"><i class="fab fa-github fa-lg"></i></a>
-                            </div>
-                            <p class="text-muted mb-0">Tasarım & Geliştirme: <strong>Elif Güngören</strong> | KOÜ BSM TBL303 © 2026</p>
-                        </div>
-                    </div>
-                </div>
-            </footer>
+<footer class="bg-white border-top shadow-sm mt-4 pt-4 pb-3"><div class="container-fluid px-4"><div class="row small text-gray-700"><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">BrickMaster Studio &amp; Store</h6><p class="text-muted mb-1">Orijinal LEGO koleksiyon setleri, özel MOC tasarımları ve dijital montaj kılavuzları portalı.</p></div><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">Adres &amp; İletişim</h6><p class="text-muted mb-1">KOÜ Umuttepe Yerleşkesi, Bilişim Sistemleri Mühendisliği, İzmit / Kocaeli</p><a href="contact.html">İletişim sayfası</a></div><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">Bağlantılar &amp; Künye</h6><p class="mb-1"><a href="https://github.com/elifgngrn/brickmaster-project" target="_blank" rel="noopener">GitHub deposu</a></p><span class="text-muted">Tasarım &amp; Geliştirme: Elif Güngören | KOÜ BSM TBL303 &copy; 2026</span></div></div></div></footer>
 
         </div>
     </div>
@@ -563,29 +539,24 @@
     <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
     <script src="js/sb-admin-2.min.js"></script>
 
-    <!-- Sunucusuz Form Gönderim Simülasyonları -->
     <script>
-        $(document).ready(function() {
-            // Set Ekleme Formu
-            $('#addSetForm').on('submit', function(e) {
-                e.preventDefault();
-                $('#setSuccessAlert').removeClass('d-none');
-                this.reset();
-                $('html, body').animate({
-                    scrollTop: $("#setSuccessAlert").offset().top - 80
-                }, 400);
-            });
-
-            // Duyuru Ekleme Formu
-            $('#addAnnouncementForm').on('submit', function(e) {
-                e.preventDefault();
-                $('#announcementSuccessAlert').removeClass('d-none');
-                this.reset();
-                $('html, body').animate({
-                    scrollTop: $("#announcementSuccessAlert").offset().top - 80
-                }, 400);
-            });
-        });
-    </script>
+(function(){
+ const S='brickmaster.demo.sets', A='brickmaster.demo.announcements';
+ const read=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))||f}catch{return f}};
+ const write=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+ const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const seed=[{code:'42115',name:'Lamborghini Sián FKP 37',category:'Technic',pieces:'3696',price:'14.999 ₺'},{code:'MOC-8821',name:'Orta Çağ Gözetleme Kalesi',category:'MOC Özel',pieces:'5120',price:'9.450 ₺'},{code:'75192',name:'UCS Millennium Falcon',category:'Star Wars',pieces:'7541',price:'32.000 ₺'},{code:'11503',name:'Botanicals Çiçek Duvarı',category:'Botanicals',pieces:'879',price:'5.399,00 ₺'}];
+ let sets=read(S,null)||seed;write(S,sets);let anns=read(A,[]);
+ const tbody=document.querySelector('.table.table-hover tbody');
+ function renderSets(){if(!tbody)return;tbody.innerHTML=sets.map((x,i)=>`<tr><td>${esc(x.code)}</td><td class="text-left font-weight-bold">${esc(x.name)}</td><td>${esc(x.category)}</td><td>${esc(x.pieces)}</td><td>${esc(x.price)}</td><td><span class="badge badge-success">Demo</span></td><td><button type="button" class="btn btn-sm btn-outline-info" data-edit-set="${i}">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger" data-delete-set="${i}">Sil</button></td></tr>`).join('')}
+ let list=document.getElementById('demoAnnouncements');if(!list){list=document.createElement('div');list.id='demoAnnouncements';list.className='mt-3';document.querySelector('#addAnnouncementForm')?.insertAdjacentElement('afterend',list)}
+ function renderAnnouncements(){list.innerHTML='<h6 class="font-weight-bold">Kaydedilen demo duyuruları</h6>'+anns.map((a,i)=>`<div class="border rounded p-2 mb-2"><strong>${esc(a.title)}</strong><small class="d-block">${esc(a.date)} · ${esc(a.file||'Dosya yok')}</small><p class="small mb-1">${esc(a.content)}</p><button type="button" class="btn btn-sm btn-outline-info" data-edit-ann="${i}">Düzenle</button> <button type="button" class="btn btn-sm btn-outline-danger" data-delete-ann="${i}">Sil</button></div>`).join('')||'<p class="small text-muted">Henüz duyuru eklenmedi.</p>'}
+ document.getElementById('addSetForm')?.addEventListener('submit',e=>{e.preventDefault();sets.push({code:document.getElementById('setCode').value,name:document.getElementById('setName').value,category:document.getElementById('setCategory').value,pieces:document.getElementById('setPieces').value,price:document.getElementById('setPrice').value,description:document.getElementById('setDescription').value,image:document.getElementById('setImage').files[0]?.name||'',pdf:document.getElementById('setPdf').files[0]?.name||''});write(S,sets);renderSets();e.target.reset();document.getElementById('setSuccessAlert')?.classList.remove('d-none')});
+ document.getElementById('addAnnouncementForm')?.addEventListener('submit',e=>{e.preventDefault();anns.push({title:document.getElementById('annTitle').value,date:document.getElementById('annDate').value,tag:document.getElementById('annTag').value,content:document.getElementById('annContent').value,file:document.getElementById('annFile').files[0]?.name||''});write(A,anns);renderAnnouncements();e.target.reset();document.getElementById('announcementSuccessAlert')?.classList.remove('d-none')});
+ document.addEventListener('click',e=>{const d=e.target.closest('[data-delete-set],[data-edit-set],[data-delete-ann],[data-edit-ann]');if(!d)return;if(d.dataset.deleteSet!==undefined){sets.splice(+d.dataset.deleteSet,1);write(S,sets);renderSets()}else if(d.dataset.editSet!==undefined){const i=+d.dataset.editSet,n=prompt('Set adı',sets[i].name);if(n!==null){sets[i].name=n;write(S,sets);renderSets()}}else if(d.dataset.deleteAnn!==undefined){anns.splice(+d.dataset.deleteAnn,1);write(A,anns);renderAnnouncements()}else if(d.dataset.editAnn!==undefined){const i=+d.dataset.editAnn,n=prompt('Duyuru başlığı',anns[i].title);if(n!==null){anns[i].title=n;write(A,anns);renderAnnouncements()}}});
+ renderSets();renderAnnouncements();
+})();
+</script>
+    <script src="js/brickmaster-store.js"></script>
 </body>
 </html>

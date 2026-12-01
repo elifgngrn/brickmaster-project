@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="BrickMaster Studio & Store - İletişim ve Harita">
+    <meta name="author" content="KOÜ Bilişim Sistemleri Mühendisliği">
+
+    <title>BrickMaster - Sepetim</title>
+
+    <!-- FontAwesome & Google Fonts -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:200,300,400,600,700,800,900" rel="stylesheet">
+
+    <!-- SB Admin 2 Orijinal CSS -->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+
+    <style>
+        /* 1. SABİT ANTRASİT MENÜ BARI */
+        #accordionSidebar {
+            background-color: #2f323e !important;
+            background-image: none !important;
+        }
+
+        /* 2. KATEGORİ BAŞLIKLARI (SB-ADMIN MAVİSİNİ KESİN EZEN RENKLER) */
+        #accordionSidebar .sidebar-heading.h-blue { color: #4e88ff !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+        #accordionSidebar .sidebar-heading.h-green { color: #2ecc71 !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+        #accordionSidebar .sidebar-heading.h-yellow { color: #f1b935 !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+        #accordionSidebar .sidebar-heading.h-red { color: #e74a3b !important; font-weight: 800 !important; font-size: 0.72rem !important; letter-spacing: 0.8px; }
+
+        /* 3. KATEGORİ İKONLARI */
+        #accordionSidebar .i-blue { color: #4e88ff !important; }
+        #accordionSidebar .i-green { color: #2ecc71 !important; }
+        #accordionSidebar .i-yellow { color: #f1b935 !important; }
+        #accordionSidebar .i-red { color: #e74a3b !important; }
+
+        /* 4. MENÜ LİNKLERİ */
+        #accordionSidebar .nav-item .nav-link {
+            color: #d1d5db !important;
+            font-size: 0.92rem;
+            padding: 0.75rem 1rem;
+        }
+        #accordionSidebar .nav-item .nav-link:hover {
+            color: #ffffff !important;
+            background-color: rgba(255, 255, 255, 0.05) !important;
+        }
+
+        /* 5. AÇILIR MENÜ (COLLAPSE) İÇLİK */
+        #accordionSidebar .collapse-inner {
+            background-color: #242631 !important;
+            border: 1px solid #3c4052 !important;
+        }
+        #accordionSidebar .collapse-item {
+            color: #d1d5db !important;
+            font-size: 0.85rem !important;
+        }
+        #accordionSidebar .collapse-item:hover {
+            color: #f1b935 !important;
+            background-color: rgba(241, 185, 53, 0.1) !important;
+        }
+
+        /* ==============================================================
+           BU SAYFA "KURUMSAL" KATEGORİSİ OLDUĞU İÇİN (YEŞİL TEMA):
+           ============================================================== */
+        .brand-text-green {
+            color: #2ecc71 !important;
+            font-weight: 900 !important;
+            letter-spacing: 1.5px;
+            font-size: 1.15rem;
+        }
+        .brand-icon-green {
+            color: #2ecc71 !important;
+        }
+        #accordionSidebar .nav-item.active-green .nav-link {
+            color: #ffffff !important;
+            font-weight: bold !important;
+            background-color: rgba(46, 204, 113, 0.18) !important;
+            border-left: 4px solid #2ecc71 !important;
+        }
+
+        /* Sayfa İçi Vurgular */
+        .text-brick-green { color: #2ecc71 !important; }
+        .bg-brick-green { background-color: #2ecc71 !important; color: #fff !important; }
+        .border-left-brick-green { border-left: .25rem solid #2ecc71 !important; }
+        .border-left-brick-yellow { border-left: .25rem solid #f1b935 !important; }
+        .border-left-brick-blue { border-left: .25rem solid #4e88ff !important; }
+
+        /* Responsive Google Harita Kutusu */
+        .map-container {
+            position: relative;
+            padding-bottom: 85%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.35rem;
+        }
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+<script>document.documentElement.style.visibility="hidden";try{const u=JSON.parse(localStorage.getItem("brickmaster_user")||"null");if(!u){location.replace("login.html?redirect=cart.html")}else{document.documentElement.style.visibility="visible"}}catch(e){location.replace("login.html?redirect=cart.html")}</script></head>
+
+<body id="page-top">
+
+    <div id="wrapper">
+
+        <!-- SIDEBAR -->
+        <ul class="navbar-nav sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Logo (Kurumsal Sayfalar İçin Yeşil) -->
+            <a class="sidebar-brand d-flex align-items-center justify-content-center my-2" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15 mr-2">
+                    <i class="fas fa-cubes fa-2x brand-icon-green"></i>
+                </div>
+                <div class="sidebar-brand-text brand-text-green">BRICKMASTER</div>
+            </a>
+
+            <hr class="sidebar-divider my-1 border-secondary">
+
+            <!-- 1. VİTRİN & GİRİŞ (MAVİ) -->
+            <div class="sidebar-heading h-blue mt-3">VİTRİN & GİRİŞ</div>
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-home i-blue"></i>
+                    <span>Ana Sayfa</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider my-2 border-secondary">
+
+            <!-- 2. KURUMSAL (YEŞİL) -->
+            <div class="sidebar-heading h-green">KURUMSAL</div>
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">
+                    <i class="fas fa-fw fa-info-circle i-green"></i>
+                    <span>Hakkımızda</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="mission.html">
+                    <i class="fas fa-fw fa-bullseye i-green"></i>
+                    <span>Misyon & Vizyon</span>
+                </a>
+            </li>
+            <!-- Aktif Sekme: İletişim & Harita (Yeşil) -->
+            <li class="nav-item active-green">
+                <a class="nav-link" href="contact.html">
+                    <i class="fas fa-fw fa-envelope i-green"></i>
+                    <span>İletişim & Harita</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider my-2 border-secondary">
+
+            <!-- 3. KOLEKSİYON & BİRİMLER (SARI) -->
+            <div class="sidebar-heading h-yellow">KOLEKSİYON & BİRİMLER</div>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseProducts">
+                    <i class="fas fa-fw fa-boxes i-yellow"></i>
+                    <span>Ürünlerimiz</span>
+                </a>
+               <div id="collapseProducts" class="collapse" data-parent="#accordionSidebar">
+                    <div class="py-2 collapse-inner rounded">
+                        <h6 class="collapse-header text-warning font-weight-bold">SET MODELLERİ:</h6>
+                        <a class="collapse-item" href="product-details.html">Ferrari Daytona SP3</a>
+                        <a class="collapse-item" href="product-castle.html">MOC Orta Çağ Kalesi</a>
+                        <a class="collapse-item" href="product-falcon.html">UCS Millennium Falcon</a>
+                        <a class="collapse-item" href="product-botanicals.html">Botanicals Çiçek Duvarı</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseUnits">
+                    <i class="fas fa-fw fa-sitemap i-yellow"></i>
+                    <span>Birimlerimiz</span>
+                </a>
+                <div id="collapseUnits" class="collapse" data-parent="#accordionSidebar">
+                    <div class="py-2 collapse-inner rounded">
+                        <h6 class="collapse-header text-warning font-weight-bold">Birim Masaları:</h6>
+                        <a class="collapse-item" href="guides.html">Kılavuz Arşivi</a>
+                        <a class="collapse-item" href="logistics.html">Lojistik & Ayıklama</a>
+                    </div>
+                </div>
+            </li>
+            <!-- AYRI EKSİK PARÇA MASASI SEKMESİ -->
+            <li class="nav-item">
+                <a class="nav-link" href="missing-part.html">
+                    <i class="fas fa-fw fa-puzzle-piece i-yellow"></i>
+                    <span>Eksik Parça Masası</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider my-2 border-secondary">
+
+            <!-- 4. VERİLER & YÖNETİM (KIRMIZI) -->
+            <div class="sidebar-heading h-red">VERİLER & YÖNETİM</div>
+            <li class="nav-item">
+                <a class="nav-link" href="charts.html">
+                    <i class="fas fa-fw fa-chart-pie i-red"></i>
+                    <span>Rakamlarla BrickMaster</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="announcements.html">
+                    <i class="fas fa-fw fa-bullhorn i-red"></i>
+                    <span>Duyuru Arşivi</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="admin.html">
+                    <i class="fas fa-fw fa-user-shield i-red"></i>
+                    <span><i class="fas fa-lock small mr-1" aria-hidden="true"></i>Yönetim Paneli</span>
+                </a>
+            </li>
+
+            <hr class="sidebar-divider d-none d-md-block my-3 border-secondary">
+
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+        </ul>
+        <!-- SIDEBAR BİTİŞ -->
+
+                <!-- İÇERİK ALANI -->
+        <div id="content-wrapper" class="d-flex flex-column bg-light"><div id="content"><nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow-sm"><button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3"><i class="fa fa-bars"></i></button><h5 class="m-0 font-weight-bold text-gray-800 d-none d-sm-inline-block"><i class="fas fa-shopping-cart text-primary mr-2"></i>BrickMaster Sipariş Listesi</h5><ul class="navbar-nav ml-auto"><li class="nav-item"><div class="bm-store-controls px-2"><button class="bm-store-btn" type="button" data-open-cart>Sepet</button><button class="bm-store-btn" type="button" data-open-auth>Giriş Yap / Kayıt Ol</button><button class="bm-store-btn d-none" type="button" data-logout>Çıkış Yap</button></div></li></ul></nav>
+            <div class="container-fluid" data-cart-page>
+                <div class="d-sm-flex align-items-center justify-content-between mb-4"><div><h1 class="h3 mb-0 text-gray-800 font-weight-bold">Sepetim &amp; Sipariş Listem</h1><p class="text-muted small mb-0">Ürünlerini gözden geçir ve demo sipariş özetini oluştur.</p></div><a href="index.html" class="btn btn-sm btn-outline-primary"><i class="fas fa-arrow-left mr-1"></i>Alışverişe Devam Et</a></div>
+                <div class="alert alert-info small"><strong>Demo bilgilendirmesi:</strong> Bu sayfa istemci tarafında çalışır. Ödeme veya gerçek sipariş sunucusu yoktur.</div>
+                <div class="alert alert-success d-none" data-order-confirmation></div>
+                <div class="row" data-cart-content>
+                    <div class="col-lg-8 mb-4"><div class="card shadow-sm"><div class="card-header bg-white py-3"><h6 class="m-0 font-weight-bold text-primary">Sepetindeki Ürünler</h6></div><div class="card-body"><div data-cart-page-items></div></div></div></div>
+                    <div class="col-lg-4 mb-4"><div class="card shadow-sm border-left-primary"><div class="card-header bg-white py-3"><h6 class="m-0 font-weight-bold text-primary">Sipariş Özeti</h6></div><div class="card-body"><div class="d-flex justify-content-between mb-2"><span>Ara toplam</span><strong data-cart-subtotal>₺0,00</strong></div><div class="d-flex justify-content-between mb-2"><span>Kargo</span><strong class="text-success">Ücretsiz</strong></div><hr><div class="d-flex justify-content-between h5"><span>KDV dahil toplam</span><strong data-cart-total>₺0,00</strong></div><div class="custom-control custom-checkbox my-3"><input type="checkbox" class="custom-control-input" id="giftWrap" data-gift-wrap><label class="custom-control-label" for="giftWrap">Hediye paketi istiyorum</label></div><div class="form-group"><label for="shippingNote" class="small font-weight-bold">Kargo notu</label><textarea id="shippingNote" data-shipping-note class="form-control" rows="2" placeholder="İsteğe bağlı not"></textarea></div><button type="button" class="btn btn-primary btn-block font-weight-bold" data-checkout><i class="fas fa-check mr-1"></i>Siparişi Tamamla</button><small class="d-block text-muted mt-2">Ödeme alınmaz; yalnızca demo sipariş özeti oluşturulur.</small></div></div></div>
+                </div>
+                <div class="card shadow-sm d-none" data-cart-empty><div class="card-body text-center py-5"><i class="fas fa-shopping-cart fa-3x text-gray-300 mb-3"></i><h4 class="font-weight-bold">Sepetinizde henüz ürün bulunmuyor</h4><p class="text-muted">Ürün sayfalarından sepetinize ürün ekleyebilirsiniz.</p><a href="product-details.html" class="btn btn-success">Alışverişe Başla</a></div></div>
+            </div>
+        </div><!-- Footer -->
+<footer class="bg-white border-top shadow-sm mt-4 pt-4 pb-3"><div class="container-fluid px-4"><div class="row small text-gray-700"><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">BrickMaster Studio &amp; Store</h6><p class="text-muted mb-1">Orijinal LEGO koleksiyon setleri, özel MOC tasarımları ve dijital montaj kılavuzları portalı.</p></div><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">Adres &amp; İletişim</h6><p class="text-muted mb-1">KOÜ Umuttepe Yerleşkesi, Bilişim Sistemleri Mühendisliği, İzmit / Kocaeli</p><a href="contact.html">İletişim sayfası</a></div><div class="col-md-4 mb-3"><h6 class="font-weight-bold text-dark">Bağlantılar &amp; Künye</h6><p class="mb-1"><a href="https://github.com/elifgngrn/brickmaster-project" target="_blank" rel="noopener">GitHub deposu</a></p><span class="text-muted">Tasarım &amp; Geliştirme: Elif Güngören | KOÜ BSM TBL303 &copy; 2026</span></div></div></div></footer>
+
+        </div>
+    </div>
+
+    <!-- JS Kütüphaneleri -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="js/sb-admin-2.min.js"></script>
+
+    <!-- Form Gönderim Simülasyonu -->
+    <script>
+        $(document).ready(function() {
+            $('#contactForm').on('submit', function(e) {
+                e.preventDefault();
+                $('#contactSuccessAlert').removeClass('d-none');
+                this.reset();
+                $('html, body').animate({
+                    scrollTop: $("#contactSuccessAlert").offset().top - 80
+                }, 400);
+            });
+        });
+    </script>
+    <script src="js/brickmaster-store.js"></script>
+</body>
+</html>

@@ -1,103 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="tr">
 <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>SB Admin 2 - Login</title>
-
-    <!-- Custom fonts for this template-->
-    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
-    <link
-        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
-        rel="stylesheet">
-
-    <!-- Custom styles for this template-->
-    <link href="css/sb-admin-2.min.css" rel="stylesheet">
-
-</head>
-
-<body class="bg-gradient-primary">
-
-    <div class="container">
-
-        <!-- Outer Row -->
-        <div class="row justify-content-center">
-
-            <div class="col-xl-10 col-lg-12 col-md-9">
-
-                <div class="card o-hidden border-0 shadow-lg my-5">
-                    <div class="card-body p-0">
-                        <!-- Nested Row within Card Body -->
-                        <div class="row">
-                            <div class="col-lg-6 d-none d-lg-block bg-login-image"></div>
-                            <div class="col-lg-6">
-                                <div class="p-5">
-                                    <div class="text-center">
-                                        <h1 class="h4 text-gray-900 mb-4">Welcome Back!</h1>
-                                    </div>
-                                    <form class="user">
-                                        <div class="form-group">
-                                            <input type="email" class="form-control form-control-user"
-                                                id="exampleInputEmail" aria-describedby="emailHelp"
-                                                placeholder="Enter Email Address...">
-                                        </div>
-                                        <div class="form-group">
-                                            <input type="password" class="form-control form-control-user"
-                                                id="exampleInputPassword" placeholder="Password">
-                                        </div>
-                                        <div class="form-group">
-                                            <div class="custom-control custom-checkbox small">
-                                                <input type="checkbox" class="custom-control-input" id="customCheck">
-                                                <label class="custom-control-label" for="customCheck">Remember
-                                                    Me</label>
-                                            </div>
-                                        </div>
-                                        <a href="index.html" class="btn btn-primary btn-user btn-block">
-                                            Login
-                                        </a>
-                                        <hr>
-                                        <a href="index.html" class="btn btn-google btn-user btn-block">
-                                            <i class="fab fa-google fa-fw"></i> Login with Google
-                                        </a>
-                                        <a href="index.html" class="btn btn-facebook btn-user btn-block">
-                                            <i class="fab fa-facebook-f fa-fw"></i> Login with Facebook
-                                        </a>
-                                    </form>
-                                    <hr>
-                                    <div class="text-center">
-                                        <a class="small" href="forgot-password.html">Forgot Password?</a>
-                                    </div>
-                                    <div class="text-center">
-                                        <a class="small" href="register.html">Create an Account!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- Bootstrap core JavaScript-->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Core plugin JavaScript-->
-    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-    <!-- Custom scripts for all pages-->
-    <script src="js/sb-admin-2.min.js"></script>
-
-</body>
-
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="description" content="BrickMaster üye ve yönetici demo girişi"><title>BrickMaster | Giriş Yap</title>
+<link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet"><link href="https://fonts.googleapis.com/css?family=Nunito:300,400,600,700,800,900" rel="stylesheet"><link href="css/sb-admin-2.min.css" rel="stylesheet">
+<style>
+body{font-family:Nunito,sans-serif;background:#f4f6fb;color:#2f323e}.login-shell{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem}.login-panel{width:min(1080px,100%);min-height:650px;background:#fff;border-radius:1.25rem;overflow:hidden;box-shadow:0 1.25rem 3.5rem rgba(47,50,62,.18);display:grid;grid-template-columns: .95fr 1.05fr}.brand-side{background:linear-gradient(145deg,#2f323e,#20232d);color:#fff;padding:3.2rem;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.brand-side:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(241,185,53,.2);border-radius:50%;right:-150px;bottom:-160px;box-shadow:0 0 0 35px rgba(241,185,53,.04),0 0 0 70px rgba(78,136,255,.04)}.brand-logo{color:#f1b935;font-weight:900;letter-spacing:2px;font-size:1.25rem}.brand-title{font-size:2.3rem;line-height:1.15;font-weight:800}.brand-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:1rem;padding:1.2rem;max-width:360px;backdrop-filter:blur(8px)}.brand-card i{color:#2ecc71}.form-side{padding:3rem clamp(1.5rem,5vw,4.3rem);display:flex;flex-direction:column;justify-content:center}.form-side .nav-tabs .nav-link{color:#6c757d;font-weight:700}.form-side .nav-tabs .nav-link.active{color:#2f323e;border-color:#dee2e6 #dee2e6 #fff;border-top:3px solid #4e88ff}.demo-quick{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}.demo-note{background:#f8f9fc;border-left:4px solid #f1b935;padding:.8rem;border-radius:.4rem;font-size:.82rem}.form-control{border-radius:.55rem;padding:.7rem}.btn{border-radius:.55rem}.bm-fallback-toolbar{display:none!important}@media(max-width:767.98px){.login-shell{padding:0}.login-panel{min-height:100vh;border-radius:0;display:block}.brand-side{padding:1.5rem 1.4rem;min-height:230px}.brand-title{font-size:1.65rem}.brand-card{display:none}.brand-side .brand-foot{display:none}.form-side{padding:1.5rem 1.25rem 2rem}.login-panel:after{display:none}}
+</style></head>
+<body>
+<div class="login-shell"><main class="login-panel" data-login-page>
+<section class="brand-side"><div><a class="brand-logo text-decoration-none" href="index.html"><i class="fas fa-cubes mr-2"></i>BRICKMASTER</a><h1 class="brand-title mt-5">Tutkunu olduğun<br><span style="color:#f1b935">koleksiyona</span> katıl.</h1><p class="text-white-50 mt-3">Koleksiyon setleri, MOC tasarımları ve yapım rehberleri tek yerde.</p><div class="brand-card mt-4"><div class="d-flex justify-content-between"><span><i class="fas fa-cubes mr-2"></i>4 özel ürün</span><span><i class="fas fa-book mr-2"></i>Rehber arşivi</span></div></div></div><div class="brand-foot small text-white-50">BrickMaster Studio &amp; Store · KOÜ BSM TBL303</div></section>
+<section class="form-side"><a href="index.html" class="small text-muted mb-4"><i class="fas fa-arrow-left mr-1"></i>Ana Sayfaya Dön</a><h2 class="h3 font-weight-bold mb-1">Hesabına giriş yap</h2><p class="text-muted mb-4">Demo hesabınla devam et veya yeni hesap oluştur.</p>
+<ul class="nav nav-tabs nav-fill mb-3" role="tablist"><li class="nav-item"><a class="nav-link active" data-toggle="tab" href="#loginTab" role="tab">Giriş Yap</a></li><li class="nav-item"><a class="nav-link" data-toggle="tab" href="#registerTab" role="tab">Kayıt Ol</a></li></ul>
+<div class="tab-content"><div class="tab-pane fade show active" id="loginTab"><div class="alert alert-danger d-none" data-login-error></div><form data-login-form><div class="form-group"><label class="font-weight-bold small">E-posta / Kullanıcı adı</label><input class="form-control" type="text" name="email" autocomplete="username" required placeholder="ornek@eposta.com"></div><div class="form-group"><label class="font-weight-bold small">Şifre</label><input class="form-control" type="password" name="password" autocomplete="current-password" required placeholder="Şifreniz"></div><button class="btn btn-primary btn-block py-2 font-weight-bold">Giriş Yap <i class="fas fa-arrow-right ml-1"></i></button></form><div class="text-center text-muted small my-3">Hızlı deneme için</div><div class="demo-quick"><button type="button" class="btn btn-outline-success" data-demo-member><i class="fas fa-user mr-1"></i>Demo Üye Girişi</button><button type="button" class="btn btn-outline-danger" data-demo-admin><i class="fas fa-user-shield mr-1"></i>Demo Yönetici Girişi</button></div></div>
+<div class="tab-pane fade" id="registerTab"><div class="alert alert-danger d-none" data-register-error></div><form data-register-form><div class="form-group"><label class="font-weight-bold small">Ad Soyad</label><input class="form-control" name="name" autocomplete="name" required placeholder="Adınız Soyadınız"></div><div class="form-group"><label class="font-weight-bold small">E-posta</label><input class="form-control" type="email" name="email" autocomplete="email" required placeholder="ornek@eposta.com"></div><div class="form-group"><label class="font-weight-bold small">Şifre</label><input class="form-control" type="password" name="password" minlength="4" autocomplete="new-password" required placeholder="En az 4 karakter"></div><button class="btn btn-success btn-block py-2 font-weight-bold">Demo Hesabı Oluştur</button></form></div></div>
+<div class="demo-note mt-4"><strong><i class="fas fa-info-circle mr-1"></i>İstemci tarafı demo:</strong> Sunucu veritabanı ve güvenli kimlik doğrulama yoktur. Hesap bilgileri bu tarayıcının localStorage alanında tutulur. Gerçek şifre kullanmayın.</div>
+</section></main></div>
+<script src="vendor/jquery/jquery.min.js"></script><script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script><script src="js/brickmaster-store.js"></script>
+</body></html>
